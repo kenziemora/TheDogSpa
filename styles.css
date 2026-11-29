@@ -183,8 +183,8 @@ footer a:hover {
 
 .image1
 {
-    width: 150px;
-  height: 100px;
+    width: 200px;
+  height: auto;
   object-fit: cover;
   display: block;
   margin: 0 auto;
@@ -307,3 +307,93 @@ font-size: 13px;
     color: #392F29;
 }
 
+/* Contact Page */
+.contact-form {
+    padding: 15px;
+}
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    color: #655145;
+    margin-bottom: 5px;
+}
+
+.contact-form input, .contact-form select, .contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #B8A697;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 25px;
+    background-color: #A3AD95;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #7E8C70;
+}
+
+.contact-page aside p {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contact-page aside a {
+    color: #655145;
+    text-decoration: underline;
+    display: inline;
+    visibility: visible;
+}
+
+.contact-page aside a:hover {
+    text-decoration: underline;
+}
+
+.contact-page aside hr {
+    border: none;
+    border-top: 2px solid #D8CBBF;
+    margin: 20px 0;
+}
+
+.contact-page aside h3 {
+    margin-bottom: 20px;
+}
+
+.contact-page #main p {
+    text-indent: 0;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.home-page aside .image1 {
+    width: 100%;
+    height:250px;
+    object-fit: cover;
+    object-position: right center;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+.home-page aside figure {
+    margin: 20 0 10px;
+}
+
+.home-page aside p {
+    margin-bottom: 25px;
+}
